@@ -1,0 +1,16 @@
+# Data files (never commit)
+*.csv
+INSTRUCTIONS.txt
+
+# Python
+__pycache__/
+*.py[cod]
+.env
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# OS
+.DS_Store
